@@ -1,0 +1,2 @@
+Token = ""
+DATABASE = "data.db"
